@@ -4,9 +4,9 @@
 ;; Author: Hongyi Wu(吴鸿毅)
 ;; Email: wuhongyi@qq.com 
 ;; Created: 五 12月 17 20:14:52 2021 (+0800)
-;; Last-Updated: 五 11月  6 14:54:41 2026 (+0800)
+;; Last-Updated: 五 12月  4 20:05:26 2026 (+0800)
 ;;           By: Hongyi Wu(吴鸿毅)
-;;     Update #: 68
+;;     Update #: 69
 ;; URL: http://wuhongyi.cn -->
 
 # A general-purpose digital data acquisition system(GDDAQ-CAEN)
@@ -20,13 +20,13 @@ This program supports the CAEN digital 2.0 data acquisition modules (x27xx), cur
 
 **Supports Linux and Windows systems.**
 
-**The current version is undergoing rapid iteration and GUI Qt will remain valid until May 06, 2027. It is recommended that everyone download the latest version in a timely manner. If you need the GUI source code, please contact Hongyi Wu(wuhongyi@qq.com / wuhongyi@pku.edu.cn).**
+**The current version is undergoing rapid iteration and GUI Qt will remain valid until June 04, 2027. It is recommended that everyone download the latest version in a timely manner. If you need the GUI source code, please contact Hongyi Wu(wuhongyi@qq.com / wuhongyi@pku.edu.cn).**
 
 
 
 ## Version
 
-- **GUI Qt: version 2026.11.06**
+- **GUI Qt: version 2026.12.04**
 - **DecodeAndSortAll: version 2026.03.14**
 - **EventBuilder: version 2026.01.11**
 - **DataAnalysis: version 2026.01.28**

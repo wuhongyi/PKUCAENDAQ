@@ -4,9 +4,9 @@
 ;; Author: Hongyi Wu(吴鸿毅)
 ;; Email: wuhongyi@qq.com 
 ;; Created: 五 12月 17 20:14:52 2021 (+0800)
-;; Last-Updated: 五 11月  6 14:54:42 2026 (+0800)
+;; Last-Updated: 五 12月  4 20:07:34 2026 (+0800)
 ;;           By: Hongyi Wu(吴鸿毅)
-;;     Update #: 64
+;;     Update #: 65
 ;; URL: http://wuhongyi.cn -->
 
 # A general-purpose digital data acquisition system(GDDAQ-CAEN)
@@ -19,11 +19,11 @@
 
 **支持 LINUX 和 Windows 系统。**
 
-**目前版本快速迭代中, GUI Qt 版本有效期截止 2027 年 05 月 06 日前。建议大家及时下载最新版本。**
+**目前版本快速迭代中, GUI Qt 版本有效期截止 2027 年 06 月 04 日前。建议大家及时下载最新版本。**
 
 ## 版本
 
-- **GUI Qt: version 2026.11.06**
+- **GUI Qt: version 2026.12.04**
 - **DecodeAndSortAll: version 2026.03.14**
 - **EventBuilder: version 2026.01.11**
 - **DataAnalysis: version 2026.01.28**
